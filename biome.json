@@ -13,7 +13,8 @@
       "!**/dist",
       "!**/package.json",
       "!**/jsr.json",
-      "!**/docs"
+      "!**/docs",
+      "!**/*.md"
     ]
   },
   "formatter": {
